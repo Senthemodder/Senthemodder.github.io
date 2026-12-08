@@ -929,16 +929,6 @@
       margin-bottom: 0.42rem;
     }
 
-    /* ── Selected Systems Section ── */
-    .systems-section {
-      margin-bottom: 4.4rem;
-    }
-    .systems-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.4rem;
-    }
-
     /* ── Shipped Projects ("Proudly Worked On") ── */
     .featured-grid {
       display: grid;
@@ -969,7 +959,6 @@
     .showcase-card.interactive-furniture { border-top: 6px solid #d45b88; }
     .showcase-card.decayed-reality { border-top: 6px solid #7e4b9b; }
     .showcase-card.galacticraft { border-top: 6px solid #3b6fb6; }
-    .showcase-card.contraption-engine { border-top: 6px solid #4a6fa5; }
 
     /* Project 16:9 Media Frame + Cover/In-Game Switcher */
     .project-media-wrap {
@@ -1049,7 +1038,6 @@
       border-radius: 20px;
       border: 1px dashed;
     }
-    .stamp-contraption { background: #eef3fc; color: #3b5f97; border-color: #a4c2f4; }
     .stamp-galacticraft { background: #eef3fc; color: #3b5f97; border-color: #a4c2f4; }
     .stamp-decayed { background: #f6eefc; color: #582b68; border-color: #d5b8ff; }
     .stamp-furniture { background: #fdf0f5; color: #9d3058; border-color: #f4b6cc; }
@@ -1531,7 +1519,6 @@
       .giant-me-hero { grid-template-columns: 1fr; }
       .polaroid-card { max-width: 330px; margin: 0 auto; transform: none; }
       .services-grid { grid-template-columns: 1fr; }
-      .systems-grid { grid-template-columns: 1fr; }
       .skills-matrix-grid { grid-template-columns: 1fr; }
       .contact-grid { grid-template-columns: 1fr; }
       .featured-grid { grid-template-columns: 1fr; }
@@ -1598,7 +1585,6 @@
       <nav class="nav-links">
         <a href="#teams" class="nav-link-btn">Teams</a>
         <a href="#services" class="nav-link-btn">Skills &amp; Stack</a>
-        <a href="#systems" class="nav-link-btn">Systems</a>
         <a href="#featured" class="nav-link-btn">Shipped Work</a>
         <a href="#builds" class="nav-link-btn">3D &amp; Worlds</a>
         <a href="commissions.html" class="nav-link-btn">Studio Inquiries</a>
@@ -1906,14 +1892,14 @@
           <span class="service-num">03 · Systems &amp; Compilers</span>
           <h3 class="service-title">Compilers, Toolchains &amp; Networking</h3>
           <p class="service-desc">
-            Custom compilers, code generators, cross-platform porting tools, schema checkers, test tooling, and Windows network split-tunneling software.
+            Custom compilers, code generators, cross-platform porting tools, schema checkers, test tooling, and desktop networking utilities.
           </p>
           <div class="project-tags" style="margin-bottom:0;">
             <span class="tag-chip">Rust &amp; C++</span>
             <span class="tag-chip">Python</span>
             <span class="tag-chip">Code Generation</span>
             <span class="tag-chip">Porting Tools</span>
-            <span class="tag-chip">Network Tunneling</span>
+            <span class="tag-chip">Network Tooling</span>
           </div>
         </article>
 
@@ -1975,7 +1961,7 @@
               <span class="tag-chip">PostgreSQL &amp; SQLite</span>
               <span class="tag-chip">REST &amp; WebSockets</span>
               <span class="tag-chip">Windows Desktop Apps</span>
-              <span class="tag-chip">Split-Tunnel Routing</span>
+              <span class="tag-chip">Network Routing</span>
             </div>
           </div>
           <div>
@@ -1990,114 +1976,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── Selected Systems Showcase ── -->
-    <section class="systems-section" id="systems">
-      <div class="section-header">
-        <h2 class="section-title">Selected Systems I've Built</h2>
-        <p class="section-subtitle">Custom engines, compilers, and tools built from scratch when off-the-shelf options couldn't do the job.</p>
-      </div>
-
-      <div class="systems-grid">
-
-        <!-- System 1: Custom Liquid Engine -->
-        <article class="service-card">
-          <div class="washi-tape left-corner"></div>
-          <span class="service-num">01 · Fluids &amp; Rendering</span>
-          <h3 class="service-title">Custom Fluid System</h3>
-          <p class="service-desc">
-            Ported Java-style flowing fluids into an engine with no custom liquid support. Handles flow levels, slope finding, waterfalls, pushing players and items, bucket pickup, fluid-to-stone reactions, and smooth angled top faces at 60 fps on phones and consoles.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">Flow &amp; Slope Finding</span>
-            <span class="tag-chip">Angled Fluid Surfaces</span>
-            <span class="tag-chip">Buckets &amp; Currents</span>
-            <span class="tag-chip">60fps Mobile &amp; Console</span>
-          </div>
-        </article>
-
-        <!-- System 2: Contraption & Train Engine -->
-        <article class="service-card">
-          <div class="washi-tape right-corner"></div>
-          <span class="service-num">02 · Moving Structures &amp; Trains</span>
-          <h3 class="service-title">Moving Contraption &amp; Train Engine</h3>
-          <p class="service-desc">
-            Wrote a 35,000+ line contraption and train engine from scratch that turns placed blocks into rotating machines, elevators, and multi-car trains on curved tracks while keeping onboard doors, seats, chests, and redstone working on the move.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">35,000+ Lines of Code</span>
-            <span class="tag-chip">Curved-Track Trains</span>
-            <span class="tag-chip">Onboard Storage &amp; Redstone</span>
-            <span class="tag-chip">Batched Rendering</span>
-          </div>
-        </article>
-
-        <!-- System 3: 3D Terrain & Planet Compiler -->
-        <article class="service-card">
-          <div class="washi-tape left-corner"></div>
-          <span class="service-num">03 · Worldgen Compiler</span>
-          <h3 class="service-title">3D Terrain &amp; Planet Compiler</h3>
-          <p class="service-desc">
-            Wrote a compiler that takes noise functions, height splines, and 3D cave rules in JS and compiles them into worldgen files for overhangs, rivers, and custom void-world planets and moons.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">Terrain Compiler</span>
-            <span class="tag-chip">3D Caves &amp; Overhangs</span>
-            <span class="tag-chip">Rivers &amp; Biomes</span>
-            <span class="tag-chip">Void-World Planets</span>
-          </div>
-        </article>
-
-        <!-- System 4: Planetary & Microgravity Physics -->
-        <article class="service-card">
-          <div class="washi-tape right-corner"></div>
-          <span class="service-num">04 · Space &amp; Low Gravity</span>
-          <h3 class="service-title">Planetary &amp; Low-Gravity Physics</h3>
-          <p class="service-desc">
-            Built custom lunar, orbital, and zero-G movement physics with scaled jump curves, adjusted fall speeds, and low-gravity projectile arcs for space and multi-planet worlds.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">Lunar &amp; Zero-G</span>
-            <span class="tag-chip">Custom Jump Curves</span>
-            <span class="tag-chip">Projectile Arcs</span>
-            <span class="tag-chip">Multi-Planet Worlds</span>
-          </div>
-        </article>
-
-        <!-- System 5: Cross-Platform UI & Code Porting Compilers -->
-        <article class="service-card">
-          <div class="washi-tape left-corner"></div>
-          <span class="service-num">05 · Porting &amp; Compilers</span>
-          <h3 class="service-title">Cross-Edition UI &amp; Model Porting Tools</h3>
-          <p class="service-desc">
-            Built CLI tools that convert Java mod screens, 3D item models, and gameplay logic into Bedrock format, alongside a RISC-V instruction compiler targeting a game scripting runtime.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">GUI &amp; Logic Porting</span>
-            <span class="tag-chip">RISC-V Compiler</span>
-            <span class="tag-chip">3D Model Conversion</span>
-            <span class="tag-chip">Parity Checks</span>
-          </div>
-        </article>
-
-        <!-- System 6: Split-Tunnel Desktop Network Router & Web Platforms -->
-        <article class="service-card">
-          <div class="washi-tape right-corner"></div>
-          <span class="service-num">06 · Networking &amp; Web</span>
-          <h3 class="service-title">Split-Tunnel Game Launcher &amp; Web Apps</h3>
-          <p class="service-desc">
-            Built a Windows tray launcher that routes login and web traffic over Cloudflare WARP + Sing-Box while keeping live UDP game packets on the direct ISP route so ping stays flat, plus full-stack commission web apps with split payouts.
-          </p>
-          <div class="project-tags" style="margin-bottom:0;">
-            <span class="tag-chip">Windows Split-Tunneling</span>
-            <span class="tag-chip">Direct UDP Routing</span>
-            <span class="tag-chip">Windows Tray App</span>
-            <span class="tag-chip">Split-Payout Web Apps</span>
-          </div>
-        </article>
-
       </div>
     </section>
 
@@ -2297,44 +2175,6 @@
           </div>
         </article>
 
-        <!-- 6. Moving Contraption, Train & Fluid Engine Suite -->
-        <article class="showcase-card contraption-engine">
-          <div class="washi-tape right-corner"></div>
-          <div class="project-media-wrap">
-            <div class="media-shot-tabs">
-              <button type="button" class="media-tab-btn active" data-target-img="gcCardImg" data-src="img/builds/build_04_jade_keep.webp" data-lb-idx="10">Jade Keep</button>
-              <button type="button" class="media-tab-btn" data-target-img="gcCardImg" data-src="img/builds/build_05_deepslate_fortress.webp" data-lb-idx="11">Fortress</button>
-            </div>
-            <button type="button" class="project-media-btn" id="gcCardTrigger" data-lightbox-idx="10" aria-label="Zoom contraption and worldgen showcase">
-              <img id="gcCardImg" src="img/builds/build_04_jade_keep.webp" alt="Custom architectural and contraption engine showcase" width="1920" height="1080" loading="lazy">
-              <span class="shot-zoom-pill">Click to zoom</span>
-            </button>
-          </div>
-          <div class="card-top-row">
-            <span class="stamp-pill stamp-contraption">Custom Engine Suite</span>
-            <span class="traction-pill">35,000+ LOC · 60 FPS</span>
-          </div>
-          <h3 class="project-name">Contraption, Train &amp; Fluid Compilers</h3>
-          <div class="project-tagline">"Moving multi-block structures, curved-track trains, and Java-parity fluids at 60 FPS"</div>
-          <p class="project-desc">
-            Standalone engine suite converting placed world blocks into rotating bearings, elevators, and multi-car curved-track trains (30 blocks batched per entity via bit-packed properties), paired with a 64-state flowing fluid simulator.
-          </p>
-          <div class="project-tags">
-            <span class="tag-chip">TypeScript</span>
-            <span class="tag-chip">30-Block Batching</span>
-            <span class="tag-chip">64-State Fluids</span>
-            <span class="tag-chip">Mobile &amp; Console 60 FPS</span>
-          </div>
-          <div class="project-actions">
-            <a href="#contact" class="btn-action-primary">
-              Request Technical Demo →
-            </a>
-            <a href="https://github.com/Senthemodder/bedrock-fluids-generator" target="_blank" rel="noopener" class="btn-action-secondary">
-              Fluid Generator ↗
-            </a>
-          </div>
-        </article>
-
       </div>
     </section>
 
@@ -2364,12 +2204,12 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">01 / 06</span>21 × 12 × 21 · 424 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="12" aria-label="Open build 01 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="10" aria-label="Open build 01 in full viewer">
           <img src="img/builds/build_01_stone_arena.webp" alt="Minecraft build 01 (21 x 12 x 21)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-02" class="build-stage-ctrl">↓ Next Size</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="12">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="10">Fullscreen</button>
         </div>
       </article>
 
@@ -2378,13 +2218,13 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">02 / 06</span>17 × 24 × 17 · 1,208 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="13" aria-label="Open build 02 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="11" aria-label="Open build 02 in full viewer">
           <img src="img/builds/build_02_spiral_watchtower.webp" alt="Minecraft build 02 (17 x 24 x 17)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-01" class="build-stage-ctrl">↑ Prev</a>
           <a href="#build-03" class="build-stage-ctrl">↓ Next Size</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="13">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="11">Fullscreen</button>
         </div>
       </article>
 
@@ -2393,13 +2233,13 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">03 / 06</span>23 × 32 × 23 · 2,123 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="14" aria-label="Open build 03 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="12" aria-label="Open build 03 in full viewer">
           <img src="img/builds/build_03_canopy_tree.webp" alt="Minecraft build 03 (23 x 32 x 23)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-02" class="build-stage-ctrl">↑ Prev</a>
           <a href="#build-04" class="build-stage-ctrl">↓ Next Size</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="14">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="12">Fullscreen</button>
         </div>
       </article>
 
@@ -2408,13 +2248,13 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">04 / 06</span>25 × 68 × 25 · 9,840 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="15" aria-label="Open build 04 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="13" aria-label="Open build 04 in full viewer">
           <img src="img/builds/build_04_jade_keep.webp" alt="Minecraft build 04 (25 x 68 x 25)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-03" class="build-stage-ctrl">↑ Prev</a>
           <a href="#build-05" class="build-stage-ctrl">↓ Next Size</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="15">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="13">Fullscreen</button>
         </div>
       </article>
 
@@ -2423,13 +2263,13 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">05 / 06</span>25 × 79 × 25 · 11,688 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="16" aria-label="Open build 05 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="14" aria-label="Open build 05 in full viewer">
           <img src="img/builds/build_05_deepslate_fortress.webp" alt="Minecraft build 05 (25 x 79 x 25)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-04" class="build-stage-ctrl">↑ Prev</a>
           <a href="#build-06" class="build-stage-ctrl">↓ Next Size</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="16">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="14">Fullscreen</button>
         </div>
       </article>
 
@@ -2438,13 +2278,13 @@
         <div class="build-hud-top">
           <span class="build-size-pill"><span class="step-tag">06 / 06</span>88 × 34 × 60 · 19,509 blocks</span>
         </div>
-        <button type="button" class="build-stage-btn" data-lightbox-idx="17" aria-label="Open build 06 in full viewer">
+        <button type="button" class="build-stage-btn" data-lightbox-idx="15" aria-label="Open build 06 in full viewer">
           <img src="img/builds/build_06_courtyard_sanctuary.webp" alt="Minecraft build 06 (88 x 34 x 60)" width="1920" height="1080" loading="lazy">
         </button>
         <div class="build-hud-bottom">
           <a href="#build-05" class="build-stage-ctrl">↑ Prev</a>
           <a href="#contact" class="build-stage-ctrl">↓ Contact</a>
-          <button type="button" class="build-stage-ctrl" data-lightbox-idx="17">Fullscreen</button>
+          <button type="button" class="build-stage-ctrl" data-lightbox-idx="15">Fullscreen</button>
         </div>
       </article>
 
@@ -2520,7 +2360,7 @@
   <div class="lightbox-backdrop" id="structureLightbox" role="dialog" aria-modal="true" aria-label="Full-screen project and build viewer">
     <div class="lightbox-dialog">
       <div class="lightbox-top">
-        <span class="lightbox-counter" id="lightboxCounter">1 / 18</span>
+        <span class="lightbox-counter" id="lightboxCounter">1 / 16</span>
         <div class="lightbox-controls">
           <button type="button" class="lightbox-btn" id="lightboxPrev" aria-label="Previous image">‹ Prev</button>
           <button type="button" class="lightbox-btn" id="lightboxNext" aria-label="Next image">Next ›</button>
@@ -3226,16 +3066,6 @@
           src: 'img/projects/galacticraft_ingame.webp',
           title: 'Galacticraft · Planetary Horizons & Gas Giant Rings',
           desc: 'Exploring alien planetary terrain, low-gravity moons, and custom celestial skyboxes.'
-        },
-        {
-          src: 'img/builds/build_04_jade_keep.webp',
-          title: 'Contraption, Train & Fluid Compilers · Custom Engine Suite',
-          desc: '35,000+ LOC moving multi-block contraption, curved-track train, and 64-state Java-parity fluid engine running at 60 FPS across mobile and console.'
-        },
-        {
-          src: 'img/builds/build_05_deepslate_fortress.webp',
-          title: 'Procedural Worldgen & Architectural Showcase',
-          desc: 'Compiled procedural terrain and large-scale architectural builds with bit-packed multi-block rendering.'
         },
         { src: 'img/builds/build_01_stone_arena.webp', title: '', desc: '' },
         { src: 'img/builds/build_02_spiral_watchtower.webp', title: '', desc: '' },
