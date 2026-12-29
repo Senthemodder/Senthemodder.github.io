@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minh Lê (@Senthemodder) · Systems Engineer CV</title>
+  <meta name="description" content="CV of Minh Lê (she/her, @Senthemodder), Systems &amp; Software Engineer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #e2e8f0;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ── Screen Action Toolbar (Non-Printing) ── */
+    .cv-toolbar {
+      max-width: 210mm;
+      margin: 18px auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tb-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 0;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .tb-btn:hover {
+      background: #f8fafc;
+      border-color: #94a3b8;
+    }
+    .tb-primary {
+      background: #1e40af;
+      border-color: #1e40af;
+      color: #ffffff;
+    }
+    .tb-primary:hover {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+    }
+
+    /* ── Single-Page A4 Sheet ── */
+    .cv-sheet {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 32px;
+      background: #ffffff;
+      color: #0f172a;
+      padding: 8.5mm 12mm;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.12);
+    }
+
+    /* Header */
+    .cv-header {
+      margin-bottom: 5px;
+    }
+    .cv-header h1 {
+      font-size: 19pt;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      line-height: 1.06;
+      color: #0f172a;
+      text-transform: uppercase;
+    }
+    .cv-role {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #334155;
+      margin-top: 1.5px;
+    }
+    .contact-row {
+      margin-top: 3px;
+      font-size: 8pt;
+      color: #334155;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px 6px;
+      line-height: 1.3;
+    }
+    .contact-row a {
+      color: #1e40af;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+    .sep {
+      color: #94a3b8;
+      user-select: none;
+    }
+
+    /* Section Headings */
+    h2.cv-section-title {
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #0f172a;
+      border-bottom: 1.2px solid #0f172a;
+      padding-bottom: 1.5px;
+      margin: 6.5px 0 3.5px;
+    }
+
+    /* Summary */
+    .cv-summary {
+      font-size: 8.25pt;
+      line-height: 1.32;
+      color: #1e293b;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5px;
+    }
+    .skill-row {
+      font-size: 8.15pt;
+      line-height: 1.3;
+      color: #1e293b;
+    }
+    .skill-row strong {
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    /* Experience Entries */
+    .cv-entry {
+      margin-bottom: 3.8px;
+    }
+    .cv-entry:last-child {
+      margin-bottom: 0;
+    }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .entry-left {
+      font-size: 8.45pt;
+      color: #0f172a;
+      line-height: 1.24;
+    }
+    .entry-left strong {
+      font-weight: 700;
+    }
+    .entry-left .entry-org {
+      color: #334155;
+      font-weight: 500;
+      font-style: italic;
+    }
+    .entry-meta {
+      font-size: 7.75pt;
+      color: #475569;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cv-desc {
+      font-size: 8.15pt;
+      line-height: 1.3;
+      color: #1e293b;
+      margin-top: 1.5px;
+    }
+    .cv-desc code {
+      font-family: ui-monospace, Consolas, 'Courier New', monospace;
+      font-size: 8.2pt;
+      color: #0f172a;
+    }
+
+    @media screen and (max-width: 840px) {
+      body {
+        padding: 0 10px 24px;
+      }
+      .cv-toolbar {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px 0;
+        flex-wrap: wrap;
+      }
+      .cv-sheet {
+        width: 100%;
+        min-height: auto;
+        padding: 1.25rem;
+      }
+      .entry-head {
+        flex-direction: column;
+        gap: 1px;
+      }
+      .entry-meta {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .cv-sheet {
+        width: 210mm !important;
+        min-height: 0 !important;
+        height: auto !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        padding: 8.5mm 12mm !important;
+      }
+      a {
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-toolbar no-print">
+    <div class="toolbar-group">
+      <a href="index.html" class="tb-btn">← Back to Portfolio</a>
+    </div>
+    <div class="toolbar-group">
+      <a href="Minh_Le_CV.pdf" download="Minh_Le_CV.pdf" class="tb-btn tb-primary">Download PDF</a>
+      <button type="button" onclick="window.print()" class="tb-btn">Print</button>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+
+    <header class="cv-header">
+      <h1>MINH LÊ</h1>
+      <div class="cv-role">Systems &amp; Software Engineer (she/her)</div>
+      <div class="contact-row">
+        <span>Hanoi, Vietnam (UTC+7 · Remote)</span>
+        <span class="sep">·</span>
+        <a href="mailto:minhanhle220907@gmail.com">minhanhle220907@gmail.com</a>
+        <span class="sep">·</span>
+        <a href="https://senthemodder.github.io" target="_blank" rel="noopener">senthemodder.github.io</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/Senthemodder" target="_blank" rel="noopener">github.com/Senthemodder</a>
+        <span class="sep">·</span>
+        <a href="https://www.linkedin.com/in/minh-l-561867426/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="sec-summary">
+      <h2 class="cv-section-title" id="sec-summary">Summary</h2>
+      <p class="cv-summary">
+        Systems and software engineer in Hanoi with 6 years of experience (since 2020) building game systems, Minecraft add-ons and Java mods, worldgen systems that help automate the boring parts of development, desktop and network tools, compilers, offline speech models, and web apps. Driven since childhood by curiosity about frontiers, science, and how systems work underneath.
+      </p>
+    </section>
+
+    <section aria-labelledby="sec-skills">
+      <h2 class="cv-section-title" id="sec-skills">Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-row"><strong>Languages:</strong> TypeScript, JavaScript, Java, Rust, Python, C++, C#, SQL, HTML/CSS</div>
+        <div class="skill-row"><strong>Systems, Web &amp; ML:</strong> Node.js, React, Next.js, Electron, PostgreSQL, SQLite, REST APIs, WebSockets, Win32, Cloudflare Workers, PyTorch, ONNX Runtime, Linux, Git, CI/CD</div>
+        <div class="skill-row"><strong>Game &amp; 3D:</strong> Minecraft (Bedrock &amp; Java: Fabric, NeoForge), Worldgen &amp; Custom Physics, Cross-Edition Porting, Blockbench, Blender, Three.js, Bevy</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-exp">
+      <h2 class="cv-section-title" id="sec-exp">Experience</h2>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Application Developer</strong> · <span class="entry-org">Spring Games LTD.</span></div>
+          <span class="entry-meta">Nov 2026 - Present · Contract (Remote)</span>
+        </div>
+        <p class="cv-desc">Building custom maps, skies, and gameplay systems for commercial Minecraft Marketplace projects.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Developer</strong> · <span class="entry-org">Gamefam (Pickade Ltd)</span></div>
+          <span class="entry-meta">Sep 2026 - Present · Contract (Remote)</span>
+        </div>
+        <p class="cv-desc">Building custom items, blocks, and scripted gameplay features for commercial Marketplace releases.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Contractor</strong> · <span class="entry-org">Entity Builds</span></div>
+          <span class="entry-meta">2026 - Present · Contract (Remote)</span>
+        </div>
+        <p class="cv-desc">Gameplay and feature development for commercial Minecraft Marketplace add-ons.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Software Engineer</strong> · <span class="entry-org">Pixelusion</span></div>
+          <span class="entry-meta">Feb 2026 - Present · Full-time (Remote, France)</span>
+        </div>
+        <p class="cv-desc">Co-developed <em>Dimensional Backpacks</em> (walkable pocket-room bases, dimensional rifts, <em>Dimensional Eater</em> boss), shared fluid and rendering tools, and core studio features.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Senior Developer</strong> · <span class="entry-org">Kirill Studios</span></div>
+          <span class="entry-meta">Jun 2025 - Present · Full-time (Remote)</span>
+        </div>
+        <p class="cv-desc">Leading gameplay systems, mob behavior, and custom mechanics for commercial Minecraft Marketplace releases.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Software Engineer</strong> · <span class="entry-org">CompyCraft Ltd (WildlifeCraft)</span></div>
+          <span class="entry-meta">Jun 2025 - Mar 2026 · Part-time (Remote, London)</span>
+        </div>
+        <p class="cv-desc">Built animal behavior, biome spawning, animations, and woodland foliage for <em>WildlifeCraft</em> (200+ species across 50+ biomes; 4.6/5 across 1,939+ reviews).</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Developer &amp; Contributor</strong> · <span class="entry-org">Decayed Reality / CWSBP &amp; Galacticraft</span></div>
+          <span class="entry-meta">2022 - 2023 · Open Source</span>
+        </div>
+        <p class="cv-desc">Wrote Wither Storm boss AI, growth stages, tractor beams, and tentacle attacks across 100+ commits on <em>Decayed Reality &amp; CWSBP</em> (1.68M+ downloads), and contributed to the Fabric Java rewrite of <em>Galacticraft</em> (3.7M+ downloads).</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-projects">
+      <h2 class="cv-section-title" id="sec-projects">Selected Systems &amp; Software Projects</h2>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Offline Speech &amp; Local ML Runtimes</strong> · <span class="entry-org">asr-box, fongbe-tonal-asr</span></div>
+          <span class="entry-meta">Python · PyTorch · INT8 ONNX · WebSockets</span>
+        </div>
+        <p class="cv-desc">Built offline 8 kHz telephony speech recognition and voicebot servers (PyTorch CUDA and INT8 ONNX CPU) and quantized tonal speech models.</p>
+      </article>
+
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Game Servers, Worldgen Compilers &amp; Desktop Tools</strong> · <span class="entry-org">mantle, worldbench, Windows tooling</span></div>
+          <span class="entry-meta">Rust · C# (Win32) · TypeScript · Electron</span>
+        </div>
+        <p class="cv-desc">Built a pure-Rust dual Bedrock/Java Minecraft server, an Electron and Three.js worldgen compiler, and Rust/C# Windows desktop and split-tunnel networking utilities.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-edu">
+      <h2 class="cv-section-title" id="sec-edu">Education</h2>
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Information Technology</strong> · <span class="entry-org">Hanoi University</span></div>
+          <span class="entry-meta">Aug 2025 - Present · Hanoi, Vietnam</span>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-vol">
+      <h2 class="cv-section-title" id="sec-vol">Volunteering</h2>
+      <article class="cv-entry">
+        <div class="entry-head">
+          <div class="entry-left"><strong>Fundraising Intern</strong> · <span class="entry-org">Central Committee of the Ho Chi Minh Communist Youth Union</span></div>
+          <span class="entry-meta">Dec 2024 - Present · Disaster &amp; Humanitarian Relief</span>
+        </div>
+        <p class="cv-desc">Supporting disaster and humanitarian relief fundraising campaigns and community youth drives.</p>
+      </article>
+    </section>
+
+  </main>
+
+</body>
+</html>
